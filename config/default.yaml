@@ -1,0 +1,22 @@
+# CGDM Post-Processing Pipeline Configuration
+# =============================================
+
+# Input/Output paths
+input_file: ""                    # Path to FoT result JSON (required)
+dataset_path: ""                  # Path to ground truth JSONL (required)
+output_dir: "output"              # Directory for output files
+
+# Ground truth loading
+max_samples: 0                    # Max samples to load (0 = all)
+
+# Judge model configuration
+judge:
+  model_path: ""                  # Path to judge model (e.g., QwQ-32B-Preview)
+  model_type: "qwen"             # Model architecture: qwen, llama, deepseek
+  use_mock: false                # Use mock responses (for testing without GPU)
+  max_length: 4096               # Max generation length for judge
+
+# Evaluation settings
+evaluation:
+  dataset_name: "math"           # Dataset name for type-aware comparison
+  method: "check"                # Equivalence method: check, is_equiv, grade_answer

@@ -1,0 +1,14 @@
+# Core dependencies
+sympy>=1.12
+pylatexenc>=2.10
+
+# Model loading (only needed for judge step)
+torch>=2.0
+transformers>=4.36
+
+# Data handling
+datasets>=2.14
+pandas>=2.0
+
+# Configuration
+pyyaml>=6.0
